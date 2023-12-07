@@ -7,9 +7,19 @@
     - [🪲 socket.io 파싱 이슈](https://season-broccoli-784.notion.site/socket-io-8868224a07c5478aa7d7db469799c650?pvs=4)
 
   - [💾 BE](https://season-broccoli-784.notion.site/8c30523a4b4d47039baf6fd5e7e90b2c?v=ffb320b4abb44a388eac07c6d3515806&pvs=4)
-    - [NCP VPC 서버 생성하기]
-    - [NCP VPC 서버 생성하기]
-    - [NCP VPC 서버 생성하기]
+    - [NCP VPC 서버 생성하기](https://season-broccoli-784.notion.site/NCP-VPC-e10722589ba444a7a179494e372fac5d?pvs=4)
+    - [🪲 도커 컨테이너에서 로컬호스트 MySQL에 접근 못하는 이슈](https://season-broccoli-784.notion.site/MySQL-e603efa177bd46f49f41d33299276428?pvs=4)
+    - [GitHub Actions로 CI/CD 자동화하기](https://season-broccoli-784.notion.site/GitHub-Actions-CI-CD-6c607b37cea24e5db0b20a39e30df154?pvs=4)
+    - [HTTPS 적용하기](https://season-broccoli-784.notion.site/HTTPS-a12766a4bbae4aaab356cda4cf8148e5?pvs=4)
+    - [🪲 521 Web server is down](https://season-broccoli-784.notion.site/521-Web-server-is-down-9f0707e307ea4915b655e715fddc9db5?pvs=4)
+    - [🪲 socket.io 파싱 이슈](https://season-broccoli-784.notion.site/socket-io-8868224a07c5478aa7d7db469799c650?pvs=4)
+    - [무중단 배포](https://season-broccoli-784.notion.site/882ef31d564449668a343acfc58d1c1f?pvs=4)
 
-  - [🐶 common](https://season-broccoli-784.notion.site/8c30523a4b4d47039baf6fd5e7e90b2c?v=660727f3c9794d4881d7fde8d2ce14e1&pvs=4)
-
+  - [🔮 common](https://season-broccoli-784.notion.site/8c30523a4b4d47039baf6fd5e7e90b2c?v=660727f3c9794d4881d7fde8d2ce14e1&pvs=4)
+    - [🪲 git pull 오류](https://season-broccoli-784.notion.site/git-pull-ac15f9638e354676ba91111d049f5bd7?pvs=4)
+    - [WebSocket](https://season-broccoli-784.notion.site/WebSocket-ce53df961d264ca8a6f491190a671d7b?pvs=4)
+    - [WebRTC](https://season-broccoli-784.notion.site/WebRTC-aa0965b51c864ebab7c4d65705a7c793?pvs=4)
+    - [GitHub Actions](https://season-broccoli-784.notion.site/GitHub-Actions-58a2c5f3e7ab4d9a84a41096987732dc?pvs=4)
+    - [🪲 PR Merge시 Issue 자동으로 닫기](https://season-broccoli-784.notion.site/PR-Merge-Issue-102640025a1a4994a2341436579b31e8?pvs=4)
+    - [Stream 적용기 with 챗GPT](https://season-broccoli-784.notion.site/Stream-with-GPT-f40da1c8a90146ac9f2851995313ee2e?pvs=4)
+    - [🪲 web socket은 못말려~!](https://season-broccoli-784.notion.site/web-socket-2f9fc4f00fae41ffb97decc55c3060bd?pvs=4)

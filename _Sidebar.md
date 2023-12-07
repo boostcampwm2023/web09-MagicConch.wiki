@@ -1,5 +1,5 @@
 # 회의록
-- [모든 회의록](https://season-broccoli-784.notion.site/8600ddc1ed7b4954b3dbdcd4775b9e3c?pvs=4)
+- [모든 회의록(노션)](https://season-broccoli-784.notion.site/8600ddc1ed7b4954b3dbdcd4775b9e3c?pvs=4)
 - [1주차 스크럼](https://github.com/boostcampwm2023/web09-MagicConch/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [2주차 스크럼](https://github.com/boostcampwm2023/web09-MagicConch/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC#2%EC%9D%BC%EC%B0%A8)
 - [3주차 스크럼](https://github.com/boostcampwm2023/web09-MagicConch/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC#2%EC%9D%BC%EC%B0%A8)

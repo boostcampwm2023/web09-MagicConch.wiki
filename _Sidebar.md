@@ -1,9 +1,10 @@
-# 스프린트 회의
-- [1주차]
-- [1주차]
-- [1주차]
-- [1주차]
-- [1주차]
+# 회의록
+- [모든 회의록](https://season-broccoli-784.notion.site/8600ddc1ed7b4954b3dbdcd4775b9e3c?pvs=4)
+- [1주차 스크럼](https://github.com/boostcampwm2023/web09-MagicConch/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [2주차 스크럼](https://github.com/boostcampwm2023/web09-MagicConch/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC#2%EC%9D%BC%EC%B0%A8)
+- [3주차 스크럼](https://github.com/boostcampwm2023/web09-MagicConch/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC#2%EC%9D%BC%EC%B0%A8)
+- [4주차 스크럼](https://github.com/boostcampwm2023/web09-MagicConch/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC#2%EC%9D%BC%EC%B0%A8)
+- [5주차 스크럼](https://github.com/boostcampwm2023/web09-MagicConch/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC#3%EC%9D%BC%EC%B0%A8)
 
 # [우리의 기술블로그](https://season-broccoli-784.notion.site/8c30523a4b4d47039baf6fd5e7e90b2c?v=b39be6c6aa4e42089a8bb612404e9ab2&pvs=4)
 - [🌐 FE](https://season-broccoli-784.notion.site/8c30523a4b4d47039baf6fd5e7e90b2c?v=9c4eebc67a294c7092445e8bc1233f09&pvs=4)

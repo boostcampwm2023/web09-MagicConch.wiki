@@ -15,8 +15,6 @@
     - [무중단 배포](https://season-broccoli-784.notion.site/882ef31d564449668a343acfc58d1c1f?pvs=4)
   - [🔮 common](https://season-broccoli-784.notion.site/8c30523a4b4d47039baf6fd5e7e90b2c?v=660727f3c9794d4881d7fde8d2ce14e1&pvs=4)
     - [🪲 git pull 오류](https://season-broccoli-784.notion.site/git-pull-ac15f9638e354676ba91111d049f5bd7?pvs=4)
-    - [WebSocket](https://season-broccoli-784.notion.site/WebSocket-ce53df961d264ca8a6f491190a671d7b?pvs=4)
-    - [WebRTC](https://season-broccoli-784.notion.site/WebRTC-aa0965b51c864ebab7c4d65705a7c793?pvs=4)
     - [GitHub Actions](https://season-broccoli-784.notion.site/GitHub-Actions-58a2c5f3e7ab4d9a84a41096987732dc?pvs=4)
     - [🪲 PR Merge시 Issue 자동으로 닫기](https://season-broccoli-784.notion.site/PR-Merge-Issue-102640025a1a4994a2341436579b31e8?pvs=4)
     - [Stream 적용기 with 챗GPT](https://season-broccoli-784.notion.site/Stream-with-GPT-f40da1c8a90146ac9f2851995313ee2e?pvs=4)

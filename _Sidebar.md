@@ -1,3 +1,6 @@
+# 소개
+## 팀소개
+## 프로젝트 소개
 # 회의록
 ## 스크럼
 - [1주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)

@@ -1,6 +1,6 @@
 # 💫 🔮 마법의 소라고둥 🔮 💫
 
-## **🃏 AI 타로 채팅 서비스 & 실시간 화상 타로 상담 플랫폼 🃏**
+## **🃏 AI 타로 & 실시간 화상 타로 상담 플랫폼 🃏**
 
 <img width="1024px" src="https://github.com/boostcampwm2023/web09-MagicConch/assets/43428643/0a46bd95-63fc-447c-ade1-bd68e82e134b"/>
 

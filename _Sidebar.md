@@ -1,27 +1,11 @@
-# 소개
-## 팀소개
-## 프로젝트 소개
-# 회의록
-## 스크럼
-- [1주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [2주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC#2%EC%9D%BC%EC%B0%A8)
-- [3주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC#2%EC%9D%BC%EC%B0%A8)
-- [4주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC#2%EC%9D%BC%EC%B0%A8)
-- [5주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC#3%EC%9D%BC%EC%B0%A8)
-## 개인 회고
-- [1주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0#1%EC%A3%BC%EC%B0%A8)
-- [2주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0#2%EC%A3%BC%EC%B0%A8)
-- [3주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0#3%EC%A3%BC%EC%B0%A8)
-- [4주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0#4%EC%A3%BC%EC%B0%A8)
-- [5주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0#5%EC%A3%BC%EC%B0%A8)
-- [6주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0#6%EC%A3%BC%EC%B0%A8)
+# 팀소개
 
-## 팀 회고
-- [1주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%ED%8C%80-%ED%9A%8C%EA%B3%A0#1%EC%A3%BC%EC%B0%A8)
-- [2주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%ED%8C%80-%ED%9A%8C%EA%B3%A0#2%EC%A3%BC%EC%B0%A8)
-- [3주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%ED%8C%80-%ED%9A%8C%EA%B3%A0#3%EC%A3%BC%EC%B0%A8)
-- [4주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%ED%8C%80-%ED%9A%8C%EA%B3%A0#4%EC%A3%BC%EC%B0%A8)
-- [5주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%ED%8C%80-%ED%9A%8C%EA%B3%A0#5%EC%A3%BC%EC%B0%A8)
+# 프로젝트 
+## 백로그
+## 기획서
+## 기술 스택
+## DB 설계
+## API 설계
 
 # [우리의 기술블로그](https://season-broccoli-784.notion.site/8c30523a4b4d47039baf6fd5e7e90b2c?v=b39be6c6aa4e42089a8bb612404e9ab2&pvs=4)
 - **[📌 FE](https://season-broccoli-784.notion.site/8c30523a4b4d47039baf6fd5e7e90b2c?v=9c4eebc67a294c7092445e8bc1233f09&pvs=4)**
@@ -44,3 +28,27 @@
   - [🚨 PR Merge시 Issue 자동으로 닫기](https://season-broccoli-784.notion.site/PR-Merge-Issue-102640025a1a4994a2341436579b31e8?pvs=4)
   - [🚨 web socket은 못말려~!](https://season-broccoli-784.notion.site/web-socket-2f9fc4f00fae41ffb97decc55c3060bd?pvs=4)
   - [🚨 socket.io 파싱 이슈 - path가 실종된다?!!](https://season-broccoli-784.notion.site/socket-io-8868224a07c5478aa7d7db469799c650?pvs=4)
+
+# 회의록
+## 스크럼
+- [1주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [2주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC#2%EC%9D%BC%EC%B0%A8)
+- [3주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC#2%EC%9D%BC%EC%B0%A8)
+- [4주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC#2%EC%9D%BC%EC%B0%A8)
+- [5주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC#3%EC%9D%BC%EC%B0%A8)
+
+## 팀 회고
+- [1주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%ED%8C%80-%ED%9A%8C%EA%B3%A0#1%EC%A3%BC%EC%B0%A8)
+- [2주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%ED%8C%80-%ED%9A%8C%EA%B3%A0#2%EC%A3%BC%EC%B0%A8)
+- [3주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%ED%8C%80-%ED%9A%8C%EA%B3%A0#3%EC%A3%BC%EC%B0%A8)
+- [4주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%ED%8C%80-%ED%9A%8C%EA%B3%A0#4%EC%A3%BC%EC%B0%A8)
+- [5주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%ED%8C%80-%ED%9A%8C%EA%B3%A0#5%EC%A3%BC%EC%B0%A8)
+
+## 개인 회고
+- [1주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0#1%EC%A3%BC%EC%B0%A8)
+- [2주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0#2%EC%A3%BC%EC%B0%A8)
+- [3주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0#3%EC%A3%BC%EC%B0%A8)
+- [4주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0#4%EC%A3%BC%EC%B0%A8)
+- [5주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0#5%EC%A3%BC%EC%B0%A8)
+- [6주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0#6%EC%A3%BC%EC%B0%A8)
+

@@ -7,6 +7,7 @@
 - [기술 스택](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [DB 설계](https://www.erdcloud.com/d/6zPAQeaGd5gmToryz)
 - [API 설계](https://www.notion.so/API-b25b527f1581445fbdaf776598f1fb07)
+- [시나리오](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%8E%A5-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 
 # 📑 [우리의 기술블로그](https://season-broccoli-784.notion.site/8c30523a4b4d47039baf6fd5e7e90b2c?v=b39be6c6aa4e42089a8bb612404e9ab2&pvs=4)
 - **[📌 FE](https://season-broccoli-784.notion.site/8c30523a4b4d47039baf6fd5e7e90b2c?v=9c4eebc67a294c7092445e8bc1233f09&pvs=4)**

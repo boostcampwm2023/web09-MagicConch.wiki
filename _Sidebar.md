@@ -3,7 +3,7 @@
 # 프로젝트 
 - 백로그
 - 기획서
-- 기술 스택
+- [기술 스택](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [DB 설계](https://www.erdcloud.com/d/6zPAQeaGd5gmToryz)
 - [API 설계](https://www.notion.so/API-b25b527f1581445fbdaf776598f1fb07)
 

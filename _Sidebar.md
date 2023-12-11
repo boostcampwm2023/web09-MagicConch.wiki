@@ -1,14 +1,14 @@
 # 🔮 타로밀크티
 - 팀 소개
 
-# 프로젝트 
+# 💻 프로젝트 
 - 백로그
 - 기획서
 - [기술 스택](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [DB 설계](https://www.erdcloud.com/d/6zPAQeaGd5gmToryz)
 - [API 설계](https://www.notion.so/API-b25b527f1581445fbdaf776598f1fb07)
 
-# [우리의 기술블로그](https://season-broccoli-784.notion.site/8c30523a4b4d47039baf6fd5e7e90b2c?v=b39be6c6aa4e42089a8bb612404e9ab2&pvs=4)
+# 📑 [우리의 기술블로그](https://season-broccoli-784.notion.site/8c30523a4b4d47039baf6fd5e7e90b2c?v=b39be6c6aa4e42089a8bb612404e9ab2&pvs=4)
 - **[📌 FE](https://season-broccoli-784.notion.site/8c30523a4b4d47039baf6fd5e7e90b2c?v=9c4eebc67a294c7092445e8bc1233f09&pvs=4)**
   - [✏️ 정적 파일 public vs src/assets](https://season-broccoli-784.notion.site/public-vs-src-assets-56e13e285f4c42858ad7233b3873f4d1?pvs=4)
   - [✏️ 카카오톡 공유](https://season-broccoli-784.notion.site/c2c5be1dff22410a855a0654944fd78c?pvs=4)
@@ -30,7 +30,7 @@
   - [🚨 web socket은 못말려~!](https://season-broccoli-784.notion.site/web-socket-2f9fc4f00fae41ffb97decc55c3060bd?pvs=4)
   - [🚨 socket.io 파싱 이슈 - path가 실종된다?!!](https://season-broccoli-784.notion.site/socket-io-8868224a07c5478aa7d7db469799c650?pvs=4)
 
-# 회의록
+# 📢 회의록
 ## 스크럼
 - [1주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [2주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC#2%EC%9D%BC%EC%B0%A8)

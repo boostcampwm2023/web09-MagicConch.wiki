@@ -1,5 +1,5 @@
 # 🔮 타로밀크티
-- 팀 소개
+- [팀 소개](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C)
 
 # 💻 프로젝트 
 - 백로그

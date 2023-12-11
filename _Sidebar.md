@@ -2,7 +2,7 @@
 - [팀 소개](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C)
 
 # 💻 프로젝트 
-- 백로그
+- [백로그](https://www.notion.so/Product-Backlog-88058d924740408a952ee52792adb375)
 - [기획서](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - [기술 스택](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [DB 설계](https://www.erdcloud.com/d/6zPAQeaGd5gmToryz)

@@ -38,6 +38,7 @@
 - [3주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC#2%EC%9D%BC%EC%B0%A8)
 - [4주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC#2%EC%9D%BC%EC%B0%A8)
 - [5주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC#3%EC%9D%BC%EC%B0%A8)
+- [6주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/6%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 ## 팀 회고
 - [1주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%ED%8C%80-%ED%9A%8C%EA%B3%A0#1%EC%A3%BC%EC%B0%A8)

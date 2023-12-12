@@ -15,7 +15,7 @@
   - [✏️ 카카오톡 공유](https://season-broccoli-784.notion.site/c2c5be1dff22410a855a0654944fd78c?pvs=4)
   - [🚨 vite에서 tailwindcss 적용 이슈](https://season-broccoli-784.notion.site/vite-tailwindcss-30c6d115fea3474482d6113c4d8d9166?pvs=4)
   - [✏️ 인터랙티브 웹 구현](https://season-broccoli-784.notion.site/37c909cc21cc414ebaf068b25941c37d)
-  - [🚨 tailwind의 문제점](https://season-broccoli-784.notion.site/tailwind-bc8ccb180e2045b7ae0be37f21788d5f)
+  - [🚨 tailwind의 장단점](https://season-broccoli-784.notion.site/tailwind-bc8ccb180e2045b7ae0be37f21788d5f)
   - [✏️ 반응형 웹 - 단위를 적절하게 사용하기](https://season-broccoli-784.notion.site/1c96e3b7d9c4449e93b11f2bbab74da3)
 
 

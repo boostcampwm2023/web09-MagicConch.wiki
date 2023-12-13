@@ -1,4 +1,4 @@
-`#무중단_배포` `#Blue/Green` `#nginx` `#graceful_shutdown`
+`#무중단_배포` `#Blue/Green` `#nginx` `#graceful_shutdown` `#Docker_Compose`
 
 <br>
 
@@ -31,7 +31,7 @@ Blue/Green 배포를 구현하기 위해 nginx를 활용했다. **버전별로 �
 
 그리고 graceful shutdown을 적용하여 실행 중인 구버전의 어플리케이션을 종료하기로 결정했다. graceful은 **더 이상 새로운 요청을 받지 않고 기존 요청들을 완료한 후에 어플리케이션을 종료** 하는 것을 의미한다. 
 
-현재 진행중인 작업을 완료하고 종료하기 때문에 사용자에게 적절한 메시지를 제공할 수 있고, 종료 프로세스를 부드럽게 수행함으로써 UX 경험을 향상 시킬 수 있다. 뿐만 아니라 트랜잭션이 진행중이더라도 완료되기까지 기다리기 때문에 데이터의 무결성을 보장할 수 있다.
+현재 진행중인 작업을 완료하고 종료하기 때문에 사용자에게 적절한 메시지를 제공할 수 있고, 종료 프로세스를 부드럽게 수행함으로써 **UX 경험을 향상** 시킬 수 있다. 뿐만 아니라 트랜잭션이 진행중이더라도 완료되기까지 기다리기 때문에 **데이터의 무결성을 보장** 할 수 있다.
 
 <br>
 
@@ -39,11 +39,27 @@ Blue/Green 배포를 구현하기 위해 nginx를 활용했다. **버전별로 �
 
 ![before](https://github.com/boostcampwm2023/web09-MagicConch/assets/70785620/9f109b91-a5ec-4b23-bb1c-980db8bb8879)
 
-Blue/Green 배포을 도입하기 전의 플로우부터 살펴보자. 하나의 인스턴스에 여러 어플리케이션을 실행시키고, nginx가 URL에 따라 서로 다른 어플리케이션으로 프록시한다.
+Blue/Green 배포을 도입하기 전의 플로우부터 살펴보자. 하나의 인스턴스에 여러 어플리케이션을 실행시키고, nginx가 URL에 따라 서로 다른 어플리케이션으로 프록시한다. 현재 WAS 서버는 3000번, 시그널링 서버는 3001번 포트를 사용하고 있다. 🏃
 
-현재 WAS 서버는 3000번, 시그널링 서버는 3001번 포트를 사용하고 있다.  
- 
-<br>
 
+#### Step1️⃣ 각 버전을 위한 Docker Compose 작성하기
+
+![docker compose](https://github.com/boostcampwm2023/web09-MagicConch/assets/70785620/4d056bfa-a586-4552-9007-d52253784f86)
+
+앞서 언급했듯이 Blue/Green 배포 전략은 운영에 필요한 서버 자원 대비 2배의 서버 자원이 필요하다. 같은 포트에서 신규 버전의 어플리케이션을 띄울 수 없으므로 Blue와 Green을 위한 Docker Compose 파일을 작성해줬다. Blue는 3000번, 3001번 포트를, 그린에서는 3002번과 3003번 포트를 사용한다.
+
+#### Step2️⃣ Blue/Green 환경을 확인하여 새로운 어플리케이션 띄우기
+
+![step2](https://github.com/boostcampwm2023/web09-MagicConch/assets/70785620/a354356f-7bc6-4fd1-a3f4-11815a545108)
+
+이제 동작 과정과 함께 Blue/Green 전략 구현 방식에 대해 알아보자. 서버 인스턴스는 Blue를 실행하는 중이며 새로운 신규 버전을 배포해야 하는 상황이다. 구버전의 어플리케이션이 Blue에서 실행되므로 Green에 신규 버전의 어플리케이션을 실행한다.
+
+#### Step3️⃣ nginx 설정 파일을 수정하여 새로운 어플리케이션으로 프록시하기
+
+![image](https://github.com/boostcampwm2023/web09-MagicConch/assets/70785620/cac16e5d-67c5-45a9-a4b8-bf9cafb6a0e1)
+
+Green에서 새로운 어플리케이션을 성공적으로 실행하면, nginx는 Green으로 프록시되로록 설정 파일을 수정해야 한다. Blue로 프록시하는 부분을 Green으로 수정한다.
+
+(작성중,,,)
 
 Authored by `@kimyu0218`

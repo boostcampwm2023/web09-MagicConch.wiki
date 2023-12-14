@@ -6,4 +6,4 @@
 ![image](https://github.com/boostcampwm2023/web09-MagicConch/assets/78946499/d5910494-480d-4caf-bb4c-5ac08a46c76c)
 ![image](https://github.com/boostcampwm2023/web09-MagicConch/assets/78946499/4d023241-badc-4b48-81e9-ff5012d1c284)
 ![녹화_2023_12_14_16_44_49_428](https://github.com/boostcampwm2023/web09-MagicConch/assets/78946499/2dda4bc2-4223-493b-81f7-1e2d8410e274)
-![녹화_2023_12_14_16_46_05_235](https://github.com/boostcampwm2023/web09-MagicConch/assets/78946499/d5f1cae4-eeec-44e7-95e4-2e338a384f1c)
+![녹화_2023_12_14_16_51_05_876](https://github.com/boostcampwm2023/web09-MagicConch/assets/78946499/4658d8ff-4d54-403e-8ad2-7eeb5d1efefb)

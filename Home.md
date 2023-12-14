@@ -24,12 +24,19 @@
     <br></br>
     <div>
         🔗 <a href="https://web09-magicconch.pages.dev">배포 링크</a>
-        |
-        🗒️<a href="https://season-broccoli-784.notion.site/Team-note-9d1bcc23f7ba463384fae13743f42c16?pvs=4">팀 노션</a>
-        |
+        &nbsp|&nbsp 
+        🎥 <a href="https://github.com/boostcampwm2023/web09-MagicConch/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EB%B0%8F-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4">주요 기능 및 시나리오</a>
+    </div>
+    <br/>
+    <div>
+        💡 <a href="https://github.com/boostcampwm2023/web09-MagicConch/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C">기획서</a>
+        📋 <a href="https://www.notion.so/Product-Backlog-88058d924740408a952ee52792adb375">백로그</a>
+        📚 <a href="https://season-broccoli-784.notion.site/8c30523a4b4d47039baf6fd5e7e90b2c?v=b39be6c6aa4e42089a8bb612404e9ab2">기술블로그</a>
+    </div>
+    <br/>
+    <div>
+        🗒️ <a href="https://season-broccoli-784.notion.site/Team-note-9d1bcc23f7ba463384fae13743f42c16?pvs=4">팀 노션</a>
         🌐 <a href="https://github.com/boostcampwm2023/web09-MagicConch/wiki">위키</a>
-        |
-        🎥<a href="https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%8E%A5-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4">시나리오</a>
     </div>
     <br>
     <a href="https://hits.seeyoufarm.com"><img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fboostcampwm2023%2Fweb09-MagicConch&count_bg=%238350C6&title_bg=%23555555&icon=github.svg&icon_color=%23E7E7E7&title=hits&edge_flat=false"/></a>
@@ -128,7 +135,7 @@
 
 ## 시스템 아키텍처
 <div align="center">
-    <img src="https://github.com/boostcampwm2023/web09-MagicConch/assets/70785620/7d827718-a11d-447b-bd61-d1819528cd60" width="80%"/>
+    <img src="https://github.com/boostcampwm2023/web09-MagicConch/assets/70785620/f3ad78e5-5fea-4bd8-a50e-022cf5122485" width="80%"/>
 </div>
 
 <br>
@@ -189,7 +196,12 @@
 
 <br>
 
-## 🔮🥛 타로 밀크티: 팀원
+## 🔮🥛 타로 밀크티 소개
+> 타로 밀크티는 **FE 3명 & BE 1명** 으로 구성되어 있어요!!
+> 
+> 인원 불균형을 해결하기 위해 FE 팀원들의 ✨ **풀스택 도전** ✨이 담겨 있어요~ 덕분에 BE 팀원은 처음 해보는 배포와 인프라를 성공적으로 마칠 수 있었습니다 🥰
+> 
+> 자세한 담당 업무는 [여기](https://github.com/boostcampwm2023/web09-MagicConch/wiki/팀-소개)를 확인해주세요 👍  
 
 <table>
   <th>J027</th>

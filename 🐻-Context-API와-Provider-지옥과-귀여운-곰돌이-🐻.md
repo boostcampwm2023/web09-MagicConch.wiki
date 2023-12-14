@@ -104,10 +104,9 @@ Recoil의 경우 key로 atom을 구분한다. 그래서 key가 중복되면 안�
 근데 Zustand는 그런 부분도 없다.
 
 ## 낮은 용량
-
-![image](https://github.com/boostcampwm2023/web09-MagicConch/assets/43428643/2f8d06bc-5189-405b-8593-a854d9960af5)
-![image](https://github.com/boostcampwm2023/web09-MagicConch/assets/43428643/ec0fffee-489c-4156-b43d-a099ad617b5a)
-![image](https://github.com/boostcampwm2023/web09-MagicConch/assets/43428643/65f51ad6-6370-433f-8452-eadd9836d8a2)
+<img width="512px" src="https://github.com/boostcampwm2023/web09-MagicConch/assets/43428643/2f8d06bc-5189-405b-8593-a854d9960af5"/>
+<img width="512px" src="https://github.com/boostcampwm2023/web09-MagicConch/assets/43428643/ec0fffee-489c-4156-b43d-a099ad617b5a"/>
+<img width="512px" src="https://github.com/boostcampwm2023/web09-MagicConch/assets/43428643/65f51ad6-6370-433f-8452-eadd9836d8a2"/>
 
 직접 비교 해봐도 1.1kB로 제일 낮은걸 확인할 수 있다.
 

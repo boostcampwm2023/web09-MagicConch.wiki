@@ -25,7 +25,7 @@ Rolling 배포는 트래픽을 점진적으로 옮기는 배포 전략으로, �
 <br>
 
 ### nginx와 graceful shutdown의 도입
-![nginx and graceful shutdown](https://github.com/boostcampwm2023/web09-MagicConch/assets/70785620/8875b77c-b755-4933-8ec0-fdbf7d9d1e26)
+![nginx and graceful shutdown](https://github.com/boostcampwm2023/web09-MagicConch/assets/70785620/b063bec3-0196-4e36-a68b-c96aa4ab21ae)
 
 Blue/Green 배포를 구현하기 위해 nginx를 활용했다. **버전별로 포트 번호를 다르게** 사용하여 신규 버전을 구동하고, 신규 어플리케이션이 동작하면 nginx 설정 파일을 수정하여 신규 어플리케이션으로 프록시한다.
 

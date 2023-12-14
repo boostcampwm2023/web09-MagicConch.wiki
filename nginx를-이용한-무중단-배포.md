@@ -25,7 +25,7 @@ Rolling 배포는 트래픽을 점진적으로 옮기는 배포 전략으로, �
 <br>
 
 ### nginx와 graceful shutdown의 도입
-![NGINX ans Graceful Shutdown](https://github.com/boostcampwm2023/web09-MagicConch/assets/70785620/fdc3cb1e-26e3-4ae5-a48f-96e86b9813e7)
+![nginx and graceful shutdown](https://github.com/boostcampwm2023/web09-MagicConch/assets/70785620/8875b77c-b755-4933-8ec0-fdbf7d9d1e26)
 
 Blue/Green 배포를 구현하기 위해 nginx를 활용했다. **버전별로 포트 번호를 다르게** 사용하여 신규 버전을 구동하고, 신규 어플리케이션이 동작하면 nginx 설정 파일을 수정하여 신규 어플리케이션으로 프록시한다.
 
@@ -37,14 +37,14 @@ Blue/Green 배포를 구현하기 위해 nginx를 활용했다. **버전별로 �
 
 ### Blue/Green 배포 구현 과정
 
-![before](https://github.com/boostcampwm2023/web09-MagicConch/assets/70785620/9f109b91-a5ec-4b23-bb1c-980db8bb8879)
+![before](https://github.com/boostcampwm2023/web09-MagicConch/assets/70785620/69476f5c-d265-4757-b45d-d393d187d10d)
 
 Blue/Green 배포을 도입하기 전의 플로우부터 살펴보자. 하나의 인스턴스에 여러 어플리케이션을 실행시키고, nginx가 URL에 따라 서로 다른 어플리케이션으로 프록시한다. 현재 WAS 서버는 3000번, 시그널링 서버는 3001번 포트를 사용하고 있다. 🏃
 
 
 #### Step1️⃣ 각 버전을 위한 Docker Compose 작성하기
 
-![docker compose](https://github.com/boostcampwm2023/web09-MagicConch/assets/70785620/4d056bfa-a586-4552-9007-d52253784f86)
+![docker compose](https://github.com/boostcampwm2023/web09-MagicConch/assets/70785620/26bca0f8-697f-4b71-8c69-e497c1e9fbb1)
 
 앞서 언급했듯이 Blue/Green 배포 전략은 운영에 필요한 서버 자원 대비 2배의 서버 자원이 필요하다. 같은 포트에서 신규 버전의 어플리케이션을 띄울 수 없으므로 Blue와 Green을 위한 Docker Compose 파일을 작성해줬다. Blue는 3000번, 3001번 포트를, 그린에서는 3002번과 3003번 포트를 사용한다.
 
@@ -56,10 +56,20 @@ Blue/Green 배포을 도입하기 전의 플로우부터 살펴보자. 하나의
 
 #### Step3️⃣ nginx 설정 파일을 수정하여 새로운 어플리케이션으로 프록시하기
 
-![image](https://github.com/boostcampwm2023/web09-MagicConch/assets/70785620/cac16e5d-67c5-45a9-a4b8-bf9cafb6a0e1)
+![step 3](https://github.com/boostcampwm2023/web09-MagicConch/assets/70785620/cac16e5d-67c5-45a9-a4b8-bf9cafb6a0e1)
 
 Green에서 새로운 어플리케이션을 성공적으로 실행하면, nginx는 Green으로 프록시되로록 설정 파일을 수정해야 한다. Blue로 프록시하는 부분을 Green으로 수정한다.
 
-(작성중,,,)
+#### Step4️⃣ graceful shutdown
+
+![step 4-1](https://github.com/boostcampwm2023/web09-MagicConch/assets/70785620/2ee7b42e-a3e9-45a7-ab86-c5cfd7333ad9)
+
+이제 tini라는 초기화 프로세스를 이용하여 graceful shutdown을 구현해보자. tini는 컨테이너가 종료될 때 발생하는 "SIGTERM" 시그널을 수신하여 컨테이너 내의 프로세스에 전달한다.
+
+![step4-2](https://github.com/boostcampwm2023/web09-MagicConch/assets/70785620/971d09eb-b9aa-4640-9dab-82c1dbadc55b)
+
+Blue 버전의 프로세스들은 SIGTERM이라는 이벤트를 듣고 `server.close()`를 호출하여 새로운 요청을 받지 않도록 서버를 닫는다. 현재 진행중인 작업이 끝날 때까지 기다렸다가 작업이 끝나면 `app.close()`를 통해 정상적으로 종료된다.
+
+---
 
 Authored by `@kimyu0218`

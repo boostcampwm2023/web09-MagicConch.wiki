@@ -68,7 +68,7 @@ Green에서 새로운 어플리케이션을 성공적으로 실행하면, nginx�
 
 ![step4-2](https://github.com/boostcampwm2023/web09-MagicConch/assets/70785620/971d09eb-b9aa-4640-9dab-82c1dbadc55b)
 
-Blue 버전의 프로세스들은 SIGTERM이라는 이벤트를 듣고 `server.close()`를 호출하여 새로운 요청을 받지 않도록 서버를 닫는다. 현재 진행중인 작업이 끝날 때까지 기다렸다가 작업이 끝나면 `app.close()`를 통해 정상적으로 종료된다.
+Blue 버전의 프로세스들은 SIGTERM이라는 이벤트를 듣고 `server.close()`를 호출하여 새로운 요청을 받지 않도록 서버를 닫는다. 현재 진행중인 작업이 끝날 때까지 기다렸다가 작업이 끝나면 `app.close()`를 통해 정상적으로 종료된다. 👍
 
 ---
 

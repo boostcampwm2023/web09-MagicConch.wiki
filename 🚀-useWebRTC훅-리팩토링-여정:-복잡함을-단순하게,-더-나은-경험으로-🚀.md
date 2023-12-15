@@ -34,13 +34,22 @@ WebRTC는 앱에서 한번만 호출되어야 했기 때문에 싱글톤 패턴�
 
 # 그결과 의존관계가 단순해졌다.
 ![img_057](https://github.com/boostcampwm2023/web09-MagicConch/assets/43428643/d8478445-319c-4ec2-b4f0-ae767d15749e)
+처음에 복잡해 보였던 의존관계가 없어지고 훅을 간단히 사용할 수 있게 되었다.  
+그리고 무조건 최상단의 컴포넌트에서 호출할 필요가 없어져 Props Drilling 역시 해결 되었다.  
 
 # useWebRTC훅도 단순해졌다.
 ![img_058](https://github.com/boostcampwm2023/web09-MagicConch/assets/43428643/44bbe87a-a43a-4908-bec9-7d758d29433a)
+위의 결과로 인해 useWebRTC 훅은 이제 초라해졌다. 
+무수히 많은 변수, 함수를 리턴 했었는데 이제 startWebRTC, endWebRTC 함수만 리턴한다.  
 
 # 다시 비교해봐도 정말 단순해졌다.
 ![img_059](https://github.com/boostcampwm2023/web09-MagicConch/assets/43428643/e0836fe7-c687-4637-988a-faed0abe2ede)
+훅 사용성이 개선되었기에 어떤 훅이 어떤 기능을 하는지 한눈에 파악하기 쉬워졌다.
+추가적으로 디버깅, 코드의 추가와 수정 역시 쉬워지게 되었다.
 
-# 
-![img_060](https://github.com/boostcampwm2023/web09-MagicConch/assets/43428643/00c086e0-988b-4b6e-b2b2-8f51a78cfb56)
+마지막으로 이번에 이렇게 리팩토링을 진행하면서 두가지를 배웠다.
+1. 훅을 작성하기 전에는 정말 라이플 사이클 안에 포함되어야 하는 로직인지 생각을 하자
+2. 테스트 코드를 반드시 작성하자.
 
+테스트 코드가 없어서 리팩토링을 할 때 손수 테스트를 진행했기에 테스트 코드가 더 와닿았다.
+그래서 이번 부스트 캠프 일정이 끝나면 테스트 코드를 제일 먼저 작성할 예정이다.

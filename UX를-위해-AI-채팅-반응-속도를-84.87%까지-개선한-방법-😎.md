@@ -28,7 +28,7 @@ AI 채팅 기능은 server에서 Clova Studio API에 요청을 보내고, 그 �
 사용자의 불편함을 stream을 사용해 개선해보았습니다.
 
 기존에는 server가 Clova Studio API 응답을 완전한 문장으로 받아서 이를 한번에 client에게 전달해주는 방식이었다면,  
-이번에는 stream으로 응답을 받아 server가 stream을 읽어들이면서 token 담위로 client에게 전달해주는 방식으로 개선하고자 하였습니다.
+이번에는 stream으로 응답을 받아 server가 stream을 읽어들이면서 token 단위로 client에게 전달해주는 방식으로 개선하고자 하였습니다.
 
 <br>
 <br>

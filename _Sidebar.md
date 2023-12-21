@@ -49,9 +49,9 @@
 - [1주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%8F%AB-1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81)
 - [2주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%8F%AB-2%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81)
 - [3주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%8F%AB-3%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81)
-- [4주차]()
-- [5주차]()
-- [6주차]()
+- [4주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%8F%AB-4%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81)
+- [5주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%8F%AB-5%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81)
+- [6주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%8F%AB-6%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81)
 
 ## 📢 회의록
 ### 💬 스크럼

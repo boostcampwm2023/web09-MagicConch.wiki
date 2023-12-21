@@ -173,7 +173,7 @@
   <tr>
     <td align="center"><b>DB<b></td>
     <td>
-      <img src="https://img.shields.io/badge/mysql-00758f.svg?style=flat&logo=mysql&logoColor=white" />
+      <img src="https://img.shields.io/badge/MySQL-00758f.svg?style=flat&logo=MySQL&logoColor=white" />
     </td>
   </tr>
   <tr>

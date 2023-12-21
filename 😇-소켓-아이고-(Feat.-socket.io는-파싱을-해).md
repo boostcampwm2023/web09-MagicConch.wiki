@@ -3,6 +3,7 @@
 
 `#socket.io` `#host_파싱` `#default_path`
 
+<br>
 
 ###  시그널링 서버만 안 되는 이야기 🎧
 ![intro](https://github.com/boostcampwm2023/web09-MagicConch/assets/70785620/088a5b08-df18-4208-bba7-ed4876ebc727)
@@ -62,5 +63,7 @@ WAS 요청은 동작하고, 시그널링 서버는 동작하지 않았던 이유
 ![image](https://github.com/boostcampwm2023/web09-MagicConch/assets/70785620/0c106a8a-a879-4e89-9465-0627295fe18b)
 
 <br>
+
+---
 
 Authored by `@kimyu0218`

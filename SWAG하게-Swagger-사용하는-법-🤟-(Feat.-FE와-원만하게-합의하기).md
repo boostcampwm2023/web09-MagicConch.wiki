@@ -1,3 +1,9 @@
+> 누구보다 간단하게, 간지나게 Swagger 사용하기 (SWAG 🤟)
+
+`#swagger` `#디자인패턴` `#빌더패턴` `#커스텀_데코레이터` `#npm_배포` 
+
+<br>
+
 ## 누구를 위한 Swagger인가
 
 Swagger는 API 문서를 간편하게 작성하도록 돕지만, 너무 많은 데코레이터들은 코드의 가독성을 해친다. FE분을 위해 작성한 Swagger 데코레이터들이 막상 본인의 코드를 망치는 아이러니한 상황인 것이다. 😂
@@ -79,3 +85,9 @@ build() {
 - [swagger 데코레이터 리팩토링 PR](https://github.com/boostcampwm2023/web09-MagicConch/pull/453)
 
 FE분들을 위한 API 문서를 작성하면서, 내 코드의 가독성도 챙기는 커스텀 데코레이터 완성 😎
+
+<br>
+
+--- 
+
+Authored by `@kimyu0218` 

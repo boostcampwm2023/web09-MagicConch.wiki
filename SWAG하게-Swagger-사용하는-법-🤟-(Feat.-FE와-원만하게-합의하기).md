@@ -99,14 +99,19 @@ build() {
 
 ## 간죽간살, NPM에 배포하기
 
-코드가 많진 않지만, ~~간지를 위해~~ 다른 프로젝트에서의 활용성도 높아 npm에 배포하기로 결심했다. 🔥[npm 사이트](https://www.npmjs.com/package/@kimyu0218/swagger-decorator-builder) 에 접속하면 내가 배포한 패키지를 확인할 수 있다. 👍
+코드가 많진 않지만, ~~간지를 위해~~ 다른 프로젝트에서의 활용성도 높아 npm에 배포하기로 결심했다. 🔥[npm 사이트](https://www.npmjs.com/package/@kimyu0218/swagger-decorator-builder) 에 접속하면 내가 배포한 패키지를 확인할 수 있다. 🤟
 
-이제 기존에 작성한 코드들을 지워주고 `@kimyu0218/swagger-decorator-builder`로 대체하기만 하면 된다. 
+이제 기존에 작성한 코드들을 지워주고 `@kimyu0218/swagger-decorator-builder`로 대체하기만 하면 된다. 👍 FE분들을 위한 API 문서를 작성하면서, 내 코드의 가독성도 챙기는 커스텀 데코레이터 완성 😎
 
+<br>
+
+## 🔗 npm에 배포하기까지의 과정
+
+- [[개발 일지] 나는 왜 Swagger Decorator Builder를 만들었을까?](https://github.com/kimyu0218/swagger-decorator-builder/wiki/%EB%82%98%EB%8A%94-%EC%99%9C-Swagger-Decorator-Builder%EB%A5%BC-%EB%A7%8C%EB%93%A4%EC%97%88%EC%9D%84%EA%B9%8C%3F)
+- [[개발 일지] 누구나 사용할 수 있는 패키지를 만들자](https://github.com/kimyu0218/swagger-decorator-builder/wiki/%EB%88%84%EA%B5%AC%EB%82%98-%EC%82%AC%EC%9A%A9%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8A%94-%ED%8C%A8%ED%82%A4%EC%A7%80%EB%A5%BC-%EB%A7%8C%EB%93%A4%EC%9E%90)
 - [swagger-decorator-builder 소스코드](https://github.com/kimyu0218/swagger-decorator-builder)
 - [swagger 데코레이터 리팩토링 PR](https://github.com/boostcampwm2023/web09-MagicConch/pull/453)
 
-FE분들을 위한 API 문서를 작성하면서, 내 코드의 가독성도 챙기는 커스텀 데코레이터 완성 😎
 
 <br>
 

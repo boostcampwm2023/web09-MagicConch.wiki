@@ -43,7 +43,7 @@
   - [🚨 git pull 오류](https://season-broccoli-784.notion.site/git-pull-ac15f9638e354676ba91111d049f5bd7?pvs=4)
   - [🚨 PR Merge시 Issue 자동으로 닫기](https://season-broccoli-784.notion.site/PR-Merge-Issue-102640025a1a4994a2341436579b31e8?pvs=4)
   - [🚨 web socket은 못말려~!](https://season-broccoli-784.notion.site/web-socket-2f9fc4f00fae41ffb97decc55c3060bd?pvs=4)
-  - [🚨 socket.io 파싱 이슈 - path가 실종된다?!!](https://season-broccoli-784.notion.site/socket-io-8868224a07c5478aa7d7db469799c650?pvs=4)
+  - [🚨 당신의 socket.io가 동작하지 않는 이유 (Feat. socket.io는 파싱을 해)](https://kimyu0218.tistory.com/44)
 
 ## 🧑‍🏫 멘토링 일지
 - [1주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%8F%AB-1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81)

@@ -32,8 +32,8 @@
 ### [📌 BE](https://season-broccoli-784.notion.site/8c30523a4b4d47039baf6fd5e7e90b2c?v=ffb320b4abb44a388eac07c6d3515806&pvs=4)
 - [✏️ NCP VPC 서버 생성하기](https://season-broccoli-784.notion.site/NCP-VPC-e10722589ba444a7a179494e372fac5d?pvs=4)
 - [✏️ HTTPS 적용하기](https://season-broccoli-784.notion.site/HTTPS-a12766a4bbae4aaab356cda4cf8148e5?pvs=4)
-- [✏️ 블루/그린 무중단 배포 구현하기 1편 (NGINX/Docker Compose)](https://kimyu0218.tistory.com/55)
-- [✏️ 블루/그린 무중단 배포 구현하기 2편 (GitHub Actions/Shell Script)](https://kimyu0218.tistory.com/56)
+- [✏️ Blue/Green 무중단 배포 구현하기 1편 (NGINX/Docker Compose)](https://kimyu0218.tistory.com/55)
+- [✏️ Blue/Green 무중단 배포 구현하기 2편 (GitHub Actions/Shell Script)](https://kimyu0218.tistory.com/56)
 - [🚨 521 Web server is down](https://season-broccoli-784.notion.site/521-Web-server-is-down-9f0707e307ea4915b655e715fddc9db5?pvs=4)
 - [🚨 도커 컨테이너에서 로컬호스트 MySQL에 접근 못하는 이슈](https://season-broccoli-784.notion.site/MySQL-e603efa177bd46f49f41d33299276428?pvs=4)
 

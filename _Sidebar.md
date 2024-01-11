@@ -30,7 +30,7 @@
 - [🪲 tailwind의 장단점](https://season-broccoli-784.notion.site/tailwind-bc8ccb180e2045b7ae0be37f21788d5f)
 
 ### [📌 BE](https://season-broccoli-784.notion.site/8c30523a4b4d47039baf6fd5e7e90b2c?v=ffb320b4abb44a388eac07c6d3515806&pvs=4)
-- [📒 NCP VPC 서버 생성하기](https://season-broccoli-784.notion.site/NCP-VPC-e10722589ba444a7a179494e372fac5d?pvs=4)
+- [📒 NCP 인프라 구축하기](https://season-broccoli-784.notion.site/NCP-VPC-e10722589ba444a7a179494e372fac5d?pvs=4)
 - [📒 HTTPS 적용하기](https://season-broccoli-784.notion.site/HTTPS-a12766a4bbae4aaab356cda4cf8148e5?pvs=4)
 - [📒 GitHub Actions로 CI/CD 자동화하기](https://season-broccoli-784.notion.site/GitHub-Actions-CI-CD-6c607b37cea24e5db0b20a39e30df154)
 - [📒 블루/그린 무중단 배포 구현하기](https://season-broccoli-784.notion.site/882ef31d564449668a343acfc58d1c1f?pvs=4)

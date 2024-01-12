@@ -78,4 +78,6 @@
 - [5주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0#5%EC%A3%BC%EC%B0%A8)
 - [6주차](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%F0%9F%92%AD-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0#6%EC%A3%BC%EC%B0%A8)
 
-### [🏃 Ongoing Project](https://season-broccoli-784.notion.site/77495e1cbe6f4a40ba1bbccc0fb29209?v=a246ce2ce69e4d74b5104880ed99696a)
+### 🏃 Ongoing Project
+- [회의록](https://season-broccoli-784.notion.site/77495e1cbe6f4a40ba1bbccc0fb29209?v=a246ce2ce69e4d74b5104880ed99696a)
+- [팀 회고](https://season-broccoli-784.notion.site/00651a0b637b4cc68121c54656d2f996?v=e3b36d23d85e431aaba606ae0588d216)

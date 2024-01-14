@@ -2,7 +2,7 @@
 
 ## 💻 [프로젝트](https://github.com/boostcampwm2023/web09-MagicConch/wiki) 
 - [주요 기능 및 시나리오](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EB%B0%8F-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
-- [백로그](https://www.notion.so/Product-Backlog-88058d924740408a952ee52792adb375)
+- [백로그](https://github.com/orgs/boostcampwm2023/projects/19)
 - [기획서](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - [기술 스택](https://github.com/boostcampwm2023/web09-MagicConch/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [DB 설계](https://www.erdcloud.com/d/6zPAQeaGd5gmToryz)

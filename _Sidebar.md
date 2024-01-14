@@ -31,9 +31,9 @@
 
 ### [📌 BE](https://season-broccoli-784.notion.site/8c30523a4b4d47039baf6fd5e7e90b2c?v=ffb320b4abb44a388eac07c6d3515806&pvs=4)
 - [📒 NCP 인프라 구축하기](https://season-broccoli-784.notion.site/NCP-VPC-e10722589ba444a7a179494e372fac5d?pvs=4)
-- [📒 HTTPS 적용하기](https://season-broccoli-784.notion.site/HTTPS-a12766a4bbae4aaab356cda4cf8148e5?pvs=4)
 - [📒 GitHub Actions로 CI/CD 자동화하기](https://season-broccoli-784.notion.site/GitHub-Actions-CI-CD-6c607b37cea24e5db0b20a39e30df154)
 - [📒 블루/그린 무중단 배포 구현하기](https://season-broccoli-784.notion.site/882ef31d564449668a343acfc58d1c1f?pvs=4)
+- [📒 winston과 sentry로 서버가 터지는 이유 분석하기 (+ slack webhook)](https://season-broccoli-784.notion.site/winston-sentry-slack-webhook-0a3f3d6ec066430ca49090e23eccdafb)
 - [📒 카카오 로그인 도입하기](https://season-broccoli-784.notion.site/f25ac17c3aa34b408dbd1e54a6f1f5ff?pvs=4)
 - [🪲 521 Web server is down](https://season-broccoli-784.notion.site/521-Web-server-is-down-9f0707e307ea4915b655e715fddc9db5?pvs=4)
 - [🪲 도커 컨테이너에서 호스트 MySQL에 접근 못하는 이슈](https://season-broccoli-784.notion.site/MySQL-e603efa177bd46f49f41d33299276428?pvs=4)

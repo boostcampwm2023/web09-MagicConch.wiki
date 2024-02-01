@@ -171,6 +171,7 @@
       <img src="https://img.shields.io/badge/TypeORM-fe0902.svg?style=flat&logo=typeorm&logoColor=white" />
       <img src="https://img.shields.io/badge/Supertest-red.svg?style=flat&logo=supertest&logoColor=white" />
       <img src="https://img.shields.io/badge/Passport-black.svg?style=flat&logo=passport&logoColor=35df79" />
+      <img src="https://img.shields.io/badge/winston-white.svg?style=flat&logo=winston&logoColor=black" />
     </td>
   </tr>
   <tr>

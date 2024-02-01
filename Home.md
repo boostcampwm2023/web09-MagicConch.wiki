@@ -133,9 +133,7 @@
 <br>
 
 ## 시스템 아키텍처
-<div align="center">
-    <img src="https://github.com/boostcampwm2023/web09-MagicConch/assets/70785620/f3ad78e5-5fea-4bd8-a50e-022cf5122485" width="80%"/>
-</div>
+![magic_conch-system architecture drawio](https://github.com/boostcampwm2023/web09-MagicConch/assets/70785620/8fe194f6-4fad-4fe0-8a90-ba444c76c60d)
 
 <br>
 

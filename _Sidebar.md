@@ -37,6 +37,7 @@
 - [📒 winston과 sentry로 서버가 터지는 이유 분석하기 (+ slack webhook)](https://season-broccoli-784.notion.site/winston-sentry-slack-webhook-0a3f3d6ec066430ca49090e23eccdafb)
 - [📒 카카오 로그인 도입하기](https://season-broccoli-784.notion.site/f25ac17c3aa34b408dbd1e54a6f1f5ff?pvs=4)
 - [📒 health check로 서버 상태 확인하기](https://season-broccoli-784.notion.site/health-check-f6bbb34f71834781ba1312690731a4fd)
+- [📒 Jest와 Supertest로 코드 동작 테스트하기](https://season-broccoli-784.notion.site/Jest-Supertest-d4291e1dbdd84f36956c5eb4c65fcf82?pvs=74)
 - [🪲 521 Web server is down](https://season-broccoli-784.notion.site/521-Web-server-is-down-9f0707e307ea4915b655e715fddc9db5?pvs=4)
 - [🪲 도커 컨테이너에서 호스트 MySQL에 접근 못하는 이슈](https://season-broccoli-784.notion.site/MySQL-e603efa177bd46f49f41d33299276428?pvs=4)
 

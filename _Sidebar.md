@@ -42,8 +42,9 @@
 - [🪲 521 Web server is down](https://season-broccoli-784.notion.site/521-Web-server-is-down-9f0707e307ea4915b655e715fddc9db5?pvs=4)
 - [🪲 도커 컨테이너에서 호스트 MySQL에 접근 못하는 이슈](https://season-broccoli-784.notion.site/MySQL-e603efa177bd46f49f41d33299276428?pvs=4)
 
-### [📌 FE/BE](https://season-broccoli-784.notion.site/8c30523a4b4d47039baf6fd5e7e90b2c?v=660727f3c9794d4881d7fde8d2ce14e1&pvs=4)
+### [📌 ALL](https://season-broccoli-784.notion.site/8c30523a4b4d47039baf6fd5e7e90b2c?v=660727f3c9794d4881d7fde8d2ce14e1&pvs=4)
   - [📒 Stream 적용기 with 챗GPT](https://season-broccoli-784.notion.site/Stream-with-GPT-f40da1c8a90146ac9f2851995313ee2e?pvs=4)
+  - [📒 PR에 라벨, 이슈, 담당자 자동으로 등록하기](https://season-broccoli-784.notion.site/PR-0a0bfe8bada542ea8eae763ab320eb31?pvs=74)
   - [🪲 git pull 오류](https://season-broccoli-784.notion.site/git-pull-ac15f9638e354676ba91111d049f5bd7?pvs=4)
   - [🪲 PR Merge시 Issue 자동으로 닫기](https://season-broccoli-784.notion.site/PR-Merge-Issue-102640025a1a4994a2341436579b31e8?pvs=4)
   - [🪲 web socket은 못말려~!](https://season-broccoli-784.notion.site/web-socket-2f9fc4f00fae41ffb97decc55c3060bd?pvs=4)

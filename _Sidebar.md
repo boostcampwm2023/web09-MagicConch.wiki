@@ -32,6 +32,7 @@
 ### [📌 BE](https://season-broccoli-784.notion.site/8c30523a4b4d47039baf6fd5e7e90b2c?v=ffb320b4abb44a388eac07c6d3515806&pvs=4)
 - [📒 NCP 인프라 구축하기](https://season-broccoli-784.notion.site/NCP-VPC-e10722589ba444a7a179494e372fac5d?pvs=4)
 - [📒 GitHub Actions로 CI/CD 자동화하기](https://season-broccoli-784.notion.site/GitHub-Actions-CI-CD-6c607b37cea24e5db0b20a39e30df154)
+- [📒 SSL 인증서 발급받기](https://season-broccoli-784.notion.site/SSL-a12766a4bbae4aaab356cda4cf8148e5?pvs=74)
 - [📒 블루/그린 무중단 배포 구현하기](https://season-broccoli-784.notion.site/882ef31d564449668a343acfc58d1c1f?pvs=4)
 - [📒 graceful shutdown으로 사용자 경험 저하 방지하기](https://season-broccoli-784.notion.site/graceful-shutdown-917bb34932994cad884cfac86f0e67f4)
 - [📒 winston과 sentry로 서버가 터지는 이유 분석하기 (+ slack webhook)](https://season-broccoli-784.notion.site/winston-sentry-slack-webhook-0a3f3d6ec066430ca49090e23eccdafb)
